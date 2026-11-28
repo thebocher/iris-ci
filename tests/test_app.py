@@ -6,6 +6,6 @@ LABELS = load_iris().target_names
 
 
 def test_prediction_returns_valid_class():
-    features = (5.1, 1.4, 3.5, 0.2)
+    features = [5.1, 3.5, 1.4, 0.2]
     result = predict(features)
     assert result in LABELS
