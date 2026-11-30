@@ -4,7 +4,7 @@ from predict import predict
 
 
 st.set_page_config(page_title="Iris species predictor", page_icon="🌷")
-st.title("Iris species predictor")
+st.title("Iris species predictor (changed)")
 st.write(
     "Enter one flower’s measurements in centimeters, then select **Predict** "
     "to identify its species."
